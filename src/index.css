@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App wrapper */
+.app-container {
+  width: 100%;
+  max-width: 360px;
+  padding: 15px;
+}
+
+/* Form */
+.form-box {
+  background: #111;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+
+.form-box label {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.form-box input {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.search-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Card */
+.card {
+  background: #111;
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #00c6ff;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  color: #fff;
+  font-size: 18px;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 13px;
+  margin: 6px 0 14px;
+}
+
+/* Info */
+.info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.info div {
+  text-align: center;
+  flex: 1;
+}
+
+.info span {
+  font-size: 11px;
+  color: #888;
+}
+
+.info strong {
+  display: block;
+  font-size: 15px;
+  color: #fff;
+  margin-top: 4px;
+}
+
+/* Buttons */
+.action-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+}
+
+.profile-btn,
+.download-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+}
+
+.profile-btn {
+  background: #0072ff;
+}
+
+.download-btn {
+  background: #00b09b;
+}
